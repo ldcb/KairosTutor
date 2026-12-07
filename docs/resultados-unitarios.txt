@@ -1,0 +1,9 @@
+OK IRTK: Sin captura
+OK IRTK: Sin riesgo
+OK IRTK: Ejemplo medio
+OK IRTK: Máximo con descenso
+OK IRTK: Descenso proporcional
+OK persistencia entre instancias con proveedor de memoria
+OK respaldo y restauración
+OK JSON inválido, duplicados y claves ajenas
+OK datos corruptos no se sobrescriben

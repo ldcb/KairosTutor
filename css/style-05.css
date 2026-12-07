@@ -1,0 +1,1 @@
+.tech h3{color:#68152a;margin-top:28px}.techflow{display:grid;justify-items:center;gap:5px;margin:16px auto}.techflow div{background:#68152a;color:white;padding:12px;border-radius:8px;width:min(95%,550px);text-align:center}.techflow span{color:#b9934c;font-size:22px}@media print{.tech button{display:none}}

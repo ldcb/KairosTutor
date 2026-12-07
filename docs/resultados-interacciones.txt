@@ -1,0 +1,49 @@
+START [] 18 MI CONSTELACIÓN DE APRENDIZAJE
+0 de 9 estrellas
+☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆
+
+0% de la ruta formativa · Cada co
+NAV ['★ Acceso para jurados', 'Inicio', 'Panorama nacional', 'Perfil 360°', 'Radar', 'Acción', 'Agenda', 'Ruta', 'Microcredenciales', 'Analytics', 'Diagnóstico', 'KAIROS IMPULSA', 'Importar tutorados', 'Kárdex de estrellas', 'KAIROS GALAXIA', 'KAIROS CASOS', 'KAIROS TECH', 'KAIROS LAB']
+SAVE  P1: 20 · P2: 20 · P3: 24 · Parcial seleccionado: 20 horas programadas. Captura las horas realmente impartidas.
+
+Parcial
+1
+2
+3
+Horas impartidas
+Horas de inasistencia
+Actividades asignadas
+Actividades entregadas
+Calificación (0–10)
+Alerta docente
+No
+Sí
+Guardar registro / cambios
+Nuevo estudiante / cancelar
+Descargar respaldo de registros
+
+Guardado verificado: Alumno de prueba · Pensamiento Matemático · parcial 1. Se conservaron los demás parciales.
+
+Estudiante	Grupo	Asignatura	Parciales capturados	Acción
+Estudiante ficticio A	3A	Sin asignatura	Pendiente	
+Editar
+Borrar
+
+Estudiante ficticio B	3A	Sin asignatura	Pendiente	
+Editar
+Borrar
+
+Alumno de prueba	3B	Pensamiento Matemático	1	
+Editar
+Borrar
+PERSISTED {'id': 'mxb5awxgmbgjey', 'periods': {'1': {'hours': 20, 'absent': 4, 'assigned': 10, 'delivered': 8, 'grade': 8, 'alert': 0}}, 'name': 'Alumno de prueba', 'group': '3B', 'subject': 'Pensamiento Matemático', 'history': []}
+RADAR True
+AGENDA fields [['sid', 'select-one', 'Actividad general / grupalEstudiante ficticio AEstudiante ficticio BAlumno de prueba'], ['description', 'text', ''], ['date', 'date', ''], ['', 'submit', 'Agregar']]
+EXPERIENCE 5 de 5 retos completados
+TECH Caso	Esperado	Obtenido	Resultado
+Sin captura	Sin captura	Sin captura	Correcto
+Sin riesgo	0	0	Correcto
+Ejemplo medio	49	49	Correcto
+Máximo con descenso	100	100	Correcto
+Descenso proporcional	20	20	Correcto
+ERRORS [] []

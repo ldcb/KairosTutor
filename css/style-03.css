@@ -1,0 +1,1 @@
+.kaiAssistantChoice{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.kaiAssistantChoice button[aria-pressed=true]{outline:3px solid #b9934c;outline-offset:2px}.kaiAssistantChoice button{min-width:85px}.kaiAssistantChoice small{width:100%}

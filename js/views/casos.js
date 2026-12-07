@@ -1,0 +1,4 @@
+import { ctx } from '../core/context.js';
+import { storage } from '../core/Storage.js';
+
+export const casesView = function casesView(){return `<h2>KAIROS CASOS · ¿Cómo actuar como tutor?</h2><p>Guía orientativa con casos ficticios. No sustituye protocolos institucionales ni atención especializada. No registrar datos personales aquí.</p><input id="caseSearch" placeholder="Buscar situación..." data-kai-input="filterCases(this.value)"><div id="caseList">${ctx.kairosCases.map((c,i)=>`<details class="course" data-case="${i}"><summary>${i+1}. ${c[0]}</summary><p><b>Situación:</b> ${c[1]}</p><p><b>Cómo actuar:</b> ${c[2]}</p><p><b>Diálogo sugerido:</b> ${c[3]}</p><p><b>Evitar:</b> ${c[4]}</p><p><b>Seguimiento:</b> ${c[5]}</p><button data-kai-click="speakCase(${i})">Escuchar a Rino</button></details>`).join('')}</div>`};

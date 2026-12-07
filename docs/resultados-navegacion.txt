@@ -1,0 +1,25 @@
+START [] 18 MI CONSTELACIÓN DE APRENDIZAJE
+0 de 9 estrellas
+☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆
+
+0% de la ruta formativa · Cada co
+NAV ['★ Acceso para jurados', 'Inicio', 'Panorama nacional', 'Perfil 360°', 'Radar', 'Acción', 'Agenda', 'Ruta', 'Microcredenciales', 'Analytics', 'Diagnóstico', 'KAIROS IMPULSA', 'Importar tutorados', 'Kárdex de estrellas', 'KAIROS GALAXIA', 'KAIROS CASOS', 'KAIROS TECH', 'KAIROS LAB']
+★ Acceso para jurados KAIROS EXPERIENCE · Acceso para evaluadores  Por unos minutos, conviér []
+Inicio MI CONSTELACIÓN DE APRENDIZAJE 0 de 9 estrellas ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆  0%  []
+Panorama nacional KAIROS OBSERVATORIO EDUCATIVO 2026  Actualización: 5 de diciembre de 2 []
+Perfil 360° Importar Excel Kárdex de estrellas★ Microcredenciales del estudiante · []
+Radar Rino te acompaña  Una alerta es una invitación a revisar, no una sente []
+Acción Rino te acompaña  Registra acuerdos y da seguimiento.  ▶ Escuchar a Ri []
+Agenda Agenda tutorial Estudiante Actividad general / grupal Estudiante ficti []
+Ruta Rino te acompaña  Sigue aprendiendo a tu ritmo.  ▶ Escuchar a Rino Ban []
+Microcredenciales Rino te acompaña  Cada competencia te acerca a una nueva estrella.  ▶  []
+Analytics KAIROS EVIDENCIA · Encuesta diagnóstica a docentes Meta de la etapa lo []
+Diagnóstico KAIROS EVIDENCIA · Encuesta diagnóstica a docentes Meta de la etapa lo []
+KAIROS IMPULSA ★ Podio de estrellas · KAIROS GALAXIAImportar Excel Kárdex de estrella []
+Importar tutorados Importar tutorados desde Excel  Compatible con LISTA A: columna NOMBRE []
+Kárdex de estrellas ★ Podio de estrellas · KAIROS GALAXIA KAIROS IMPULSA · Kárdex de estre []
+KAIROS GALAXIA KAIROS GALAXIA · El universo de los grandes logros  Cada esfuerzo mere []
+KAIROS CASOS KAIROS CASOS · ¿Cómo actuar como tutor?  Guía orientativa con casos fi []
+KAIROS TECH KAIROS TECH · Ingeniería y desarrollo tecnológico  Versión 5.3 | CBTis []
+KAIROS LAB KAIROS LAB · Laboratorio de validación tecnológica  Versión 5.4 · Pilo []
+ALL ERRORS [] DIALOGS []

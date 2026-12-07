@@ -1,0 +1,4 @@
+import { ctx } from '../core/context.js';
+import { storage } from '../core/Storage.js';
+
+export const galaxyView = function galaxyView(){return `<h2>KAIROS GALAXIA · El universo de los grandes logros</h2><p>Cada esfuerzo merece brillar. Reconocimientos internos, no certificaciones oficiales.</p><label>Grupo<select id="galGroup" data-kai-change="galaxyDraw()"><option value="">Todos</option>${[...new Set(ctx.db.students.map(s=>s.group))].filter(Boolean).map(g=>`<option value="${ctx.esc(g)}">${ctx.esc(g)}</option>`).join('')}</select></label><label>Desde (opcional)<input id="galFrom" type="date" data-kai-change="galaxyDraw()"></label><label>Hasta (opcional)<input id="galTo" type="date" data-kai-change="galaxyDraw()"></label><label><input id="galNames" type="checkbox" data-kai-change="galaxyDraw()"> Mostrar nombres (uso privado o con autorización)</label><div id="galBody"></div><button data-kai-click="go('Kárdex de estrellas')">Consultar kárdex</button>`};

@@ -1,0 +1,28 @@
+
+> kairos-tutor-mvc@6.0.0 test
+> node tests/core.test.mjs && node tests/chatbot.test.mjs
+
+OK IRTK: Sin captura
+OK IRTK: Sin riesgo
+OK IRTK: Ejemplo medio
+OK IRTK: Máximo con descenso
+OK IRTK: Descenso proporcional
+OK persistencia entre instancias con proveedor de memoria
+OK respaldo y restauración
+OK JSON inválido, duplicados y claves ajenas
+OK datos corruptos no se sobrescriben
+OK equivalencia IRTK
+OK conteo general
+OK conteo grupo
+OK riesgo individual
+OK sin captura
+OK identificador y contexto
+OK recomendaciones y borrador no mutan datos
+OK descenso
+OK evolución
+OK intervención
+OK homónimos
+OK seguridad
+OK actualización de registros
+OK almacenamiento y memoria opcional
+14/14 grupos aprobados

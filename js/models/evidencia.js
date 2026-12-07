@@ -1,0 +1,6 @@
+import { ctx } from '../core/context.js';
+import { storage } from '../core/Storage.js';
+
+export const evParse = function evParse(t){let rows=[],r=[],v='',q=false; t=t.replace(/^\uFEFF/,'');for(let i=0;i<t.length;i++){let c=t[i];if(c==='"'){if(q&&t[i+1]==='"'){v+='"';i++}else q=!q}else if(c===','&&!q){r.push(v);v=''}else if((c==='\n'||c==='\r')&&!q){if(c==='\r'&&t[i+1]==='\n')i++;r.push(v);rows.push(r);r=[];v=''}else v+=c}if(q)throw Error('CSV incompleto');if(v||r.length){r.push(v);rows.push(r)}return rows.filter(r=>r.some(x=>x.trim()))};
+
+export const evAggregate = function evAggregate(rows){let norm=x=>String(x).trim().replace(/\s+/g,' ');let idx=ctx.evHeaders.map(h=>rows[0].findIndex(x=>norm(x)===norm(h)));if(idx.some(i=>i<0))throw Error('El archivo no coincide con las diez preguntas originales.');let rr=rows.slice(1);if(!rr.length||rr.some(r=>idx.some(i=>!r[i]?.trim())))throw Error('No hay respuestas completas o faltan campos.');let counts=idx.map((j,i)=>{let c=Object.create(null);rr.forEach(r=>[...new Set(i===8?r[j].split(', '):[r[j]])].forEach(x=>{x=x.trim();c[x]=(c[x]||0)+1}));return c});return {n:rr.length,counts,date:new Date().toISOString().slice(0,10),inconsistent:rr.filter(r=>r[idx[8]].includes('Ninguna de las anteriores')&&r[idx[8]].includes(', ')).length}};

@@ -1,0 +1,4 @@
+import { ctx } from '../core/context.js';
+import { storage } from '../core/Storage.js';
+
+export const impulsoCatalog = [['Responsabilidad','Cumple al menos el 90% de los compromisos acordados.'],['Empatía','Demuestra escucha activa y respeto.'],['Trabajo en equipo','Participa satisfactoriamente en tres actividades colaborativas.'],['Puntualidad','Cumple acuerdos durante cuatro semanas, considerando circunstancias justificadas.'],['Perseverancia','Cumple un plan personal de recuperación.'],['Autonomía','Elabora y sigue su plan de estudio.'],['Comunicación asertiva','Resuelve desacuerdos mediante diálogo respetuoso.'],['Liderazgo positivo','Coordina una actividad que beneficia al grupo.'],['Solidaridad','Participa en una actividad de apoyo.'],['Superación académica','Demuestra avances respecto a su desempeño inicial.']];

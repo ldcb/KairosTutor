@@ -1,0 +1,6 @@
+import { ctx } from '../core/context.js';
+import { storage } from '../core/Storage.js';
+
+export const rosterView = function rosterView(){return `<h2>Importar tutorados desde Excel</h2><p>Compatible con LISTA A: columna NOMBRE, varias hojas. Se omiten CURP y observaciones. Revisa los grupos antes de confirmar; la especialidad se usa inicialmente como grupo si no existe esa columna.</p><input type="file" accept=".xlsx,.csv" data-kai-change="rosterLoad(this)"><p id="rosterMsg" role="status"></p><div id="rosterPreview"></div><button data-kai-click="rosterSave()">Confirmar importación</button><button data-kai-click="go('Kárdex de estrellas')">Ver kárdex</button>`};
+
+export const rosterKardex = function rosterKardex(){return `<h2>KAIROS IMPULSA · Kárdex de estrellas</h2><p>Uso privado del tutor. Una estrella por competencia; ausencia de estrella no implica falta de competencia.</p><label>Buscar<input id="rkSearch" data-kai-input="rosterDraw()"></label><label>Grupo<select id="rkGroup" data-kai-change="rosterDraw()"><option value="">Todos</option>${[...new Set(ctx.db.students.map(s=>s.group))].map(g=>`<option>${ctx.esc(g)}</option>`).join('')}</select></label><button data-kai-click="rosterExport()">Descargar CSV para Excel</button><div id="rkBody"></div>`};

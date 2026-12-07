@@ -1,0 +1,4 @@
+export function mountWelcome(root,choose){
+ root.innerHTML=`<section class="welcomeScreen" aria-label="¿Quién te acompañará hoy?"><div class="welcomeArt"><img src="./assets/images/original-04.jpg" alt="KAIROS TUTOR. ¿Quién te acompañará hoy? Rino y Rina Tutor. Dos asistentes, una misma misión: acompañar para transformar."><button type="button" class="pickRino" aria-label="Seleccionar Rino Tutor">Seleccionar Rino</button><button type="button" class="pickRina" aria-label="Seleccionar Rina Tutor">Seleccionar Rina</button></div><div class="mobilePicks"><button type="button" data-choice="Rino">Seleccionar Rino</button><button type="button" data-choice="Rina">Seleccionar Rina</button></div></section>`;
+ root.querySelector('.pickRino').onclick=()=>choose('Rino');root.querySelector('.pickRina').onclick=()=>choose('Rina');root.querySelectorAll('[data-choice]').forEach(b=>b.onclick=()=>choose(b.dataset.choice));
+}

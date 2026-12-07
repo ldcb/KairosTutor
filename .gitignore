@@ -1,0 +1,9 @@
+.vercel/
+node_modules/
+.env*
+.DS_Store
+*.log
+KAIROS-respaldo*.json
+KAIROS-previo*.json
+KAIROS_respaldo*.json
+backups/

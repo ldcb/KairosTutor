@@ -1,0 +1,4 @@
+import { ctx } from '../core/context.js';
+import { storage } from '../core/Storage.js';
+
+export const evImport = async function evImport(input){let msg=document.getElementById('evMsg');try{let f=input.files[0];if(!f)return;let next=ctx.evAggregate(ctx.evParse(await f.text()));let old=ctx.evState;ctx.evState=next;try{let hist=JSON.parse(storage.getItem('kairosEvidenceHistory')||'[]');hist.push(old);storage.setItem('kairosEvidenceHistory',JSON.stringify(hist));storage.setItem('kairosEvidence38',JSON.stringify(next))}catch(e){ctx.render();document.getElementById('evMsg').textContent='Actualizado en memoria; almacenamiento bloqueado. Descarga el reporte.';return}ctx.render();document.getElementById('evMsg').textContent='Diagnóstico actualizado: '+next.n+' respuestas.'}catch(e){msg.textContent=e.message}};

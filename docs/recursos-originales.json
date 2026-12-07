@@ -1,0 +1,30 @@
+[
+  {
+    "path": "assets/images/original-01.webp",
+    "sha256": "661f0f431609d9001ce407c0137e6ead288856b17dbba73bc523feeceb7195a2",
+    "width": 1254,
+    "height": 1254,
+    "format": "WEBP"
+  },
+  {
+    "path": "assets/images/original-02.jpg",
+    "sha256": "13bbb77ff088c854fada84c9658a6dadf4aeb8b57bdecd265a3e44dfa9d5e6ab",
+    "width": 461,
+    "height": 604,
+    "format": "JPEG"
+  },
+  {
+    "path": "assets/images/original-03.jpg",
+    "sha256": "fa45603b8cde010e38e44528954cc80316921bc1b050527257d586d930109c43",
+    "width": 476,
+    "height": 625,
+    "format": "JPEG"
+  },
+  {
+    "path": "assets/images/original-04.jpg",
+    "sha256": "cee4d98c965a46032b8b1ac7e60f805503b445ed81f5ac827b507f16ea4af52f",
+    "width": 1536,
+    "height": 1024,
+    "format": "JPEG"
+  }
+]

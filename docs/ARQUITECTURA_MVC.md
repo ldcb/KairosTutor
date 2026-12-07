@@ -1,0 +1,6 @@
+# Arquitectura y mantenimiento
+`index.html` carga las hojas CSS en el orden original y `js/app.js` como módulo ES. El inicializador registra eventos, inicializa secuencialmente 15 módulos y activa el router. El registro `ctx` comparte dependencias internas y permite respetar las extensiones sucesivas de `render` y `trainingView` del original. No se expone en `window`.
+
+Los modelos contienen las funciones de riesgo, consultas y análisis, las vistas generan el marcado, los controladores reciben eventos y coordinan datos y vistas. Los servicios realizan operaciones de almacenamiento, voz, descarga e impresión. Para extender: agregar funciones exportadas a la capa correspondiente, importarlas desde el inicializador del módulo, registrar las dependencias en `ctx` y las acciones delegadas en `Events.js` si procede. No acceder directamente a localStorage desde nuevos módulos. Añadir pruebas para cada regla.
+
+Esta es una migración MVC progresiva: se preserva el orden histórico de los módulos para evitar regresiones, y todavía hay componentes de integración (por ejemplo LAB y EXPERIENCE) que contienen lógica de presentación y control juntas. No se declara desacoplamiento absoluto ni una auditoría de seguridad completa.

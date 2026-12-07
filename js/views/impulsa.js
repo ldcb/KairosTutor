@@ -1,0 +1,4 @@
+import { ctx } from '../core/context.js';
+import { storage } from '../core/Storage.js';
+
+export const impulsoView = function impulsoView(){if(!ctx.db.students.some(s=>s.id===ctx.impulsoSid))ctx.impulsoSid=ctx.db.students[0]?.id||'';return `<section style="border:2px solid #b9934c;border-radius:16px;padding:18px;margin:20px 0"><h2>KAIROS IMPULSA · Constelación de competencias para la vida</h2><p>Cada pequeño logro construye una gran trayectoria.</p><p>Reconocimientos internos, no certificaciones oficiales. Criterios propuestos para validación piloto.</p><label>Estudiante<select id="impulsoStudent" data-kai-change="impulsoSid=this.value;impulsoDraw()">${ctx.db.students.map(s=>`<option value="${ctx.esc(s.id)}" ${s.id===ctx.impulsoSid?'selected':''}>${ctx.esc(s.name)} · ${ctx.esc(s.group)}</option>`).join('')}</select></label><div id="impulsoContent"></div></section>`};
